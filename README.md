@@ -17,9 +17,7 @@ Building scalable applications and turning ideas into real-world solutions.
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech IT student at VIIT, Pune.
-- 💼 Software Engineering Intern at PristinePro Technologies.
 - 🚀 Interested in Full-Stack Development and Applied AI.
-- 🧠 Solved 390+ problems on LeetCode.
 - ⚡ Passionate about building practical software solutions.
 
 ---
